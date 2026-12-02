@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "modelVersion": "abbeys-current-season-v1",
-  "generatedAt": "2026-11-30T23:36:24.692Z",
+  "generatedAt": "2026-12-02T08:07:56.885Z",
   "weeks": [
     {
       "methodology": {
@@ -1393,8 +1393,13 @@
     }
   ],
   "currentWeek": {
-    "status": "unavailable",
-    "reason": "Current NFL schedule is missing, stale or future-dated. Frozen historical boards remain available."
+    "season": 2026,
+    "week": 13,
+    "status": "not-frozen",
+    "captureDeadline": "2026-12-06T18:00:00+00:00",
+    "registeredOrigin": "2026-12-03T13:15:00.000Z",
+    "scheduledOriginPassed": false,
+    "reason": "Week 13 has not been captured or published. A prospective manual board may still be captured before the first Sunday/Monday kickoff."
   },
   "record": {
     "wins": 0,
