@@ -24,7 +24,7 @@
   "closing_price_advantage": null,
   "notice": "Score-only walk-forward baseline. Historical closing prices alone cannot price earlier decisions. Latest nflverse revisions; not a vintage-data archive.",
   "schema_version": 1,
-  "generated_at": "2026-12-19T15:31:21.701458+00:00",
+  "generated_at": "2026-12-20T01:02:13.403835+00:00",
   "seasons": [
     2023,
     2026
