@@ -1,19 +1,19 @@
 {
-  "games": 982,
-  "margin_error_points": 13.470157968280029,
-  "total_error_points": 13.66927433630003,
+  "games": 991,
+  "margin_error_points": 13.497071000564057,
+  "total_error_points": 13.679600183056966,
   "opponent_adjusted": {
-    "margin_error_points": 12.962461565079982,
-    "total_error_points": 13.566473190534877,
-    "margin_improvement_points": 0.5076964032000468,
-    "total_improvement_points": 0.10280114576515231,
+    "margin_error_points": 13.007483366669558,
+    "total_error_points": 13.56972444519797,
+    "margin_improvement_points": 0.4895876338944998,
+    "total_improvement_points": 0.10987573785899585,
     "margin_improvement_range_95": [
-      0.17511760854769598,
-      0.8344753426309044
+      0.15494785221978802,
+      0.8193902434963061
     ],
     "total_improvement_range_95": [
-      -0.12571758582995862,
-      0.3413234256561779
+      -0.11987449030159247,
+      0.3501111148737319
     ],
     "decision": "do_not_promote",
     "early_week_prior_games": 6,
@@ -24,7 +24,7 @@
   "closing_price_advantage": null,
   "notice": "Score-only walk-forward baseline. Historical closing prices alone cannot price earlier decisions. Latest nflverse revisions; not a vintage-data archive.",
   "schema_version": 1,
-  "generated_at": "2026-12-28T02:13:14.873121+00:00",
+  "generated_at": "2026-12-28T20:53:35.817833+00:00",
   "seasons": [
     2023,
     2026
