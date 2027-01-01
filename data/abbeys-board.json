@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "modelVersion": "abbeys-current-season-v1",
-  "generatedAt": "2026-12-31T18:02:06.404Z",
+  "generatedAt": "2027-01-01T02:55:11.770Z",
   "weeks": [
     {
       "methodology": {
@@ -1393,8 +1393,13 @@
     }
   ],
   "currentWeek": {
-    "status": "unavailable",
-    "reason": "Current NFL schedule is missing, stale or future-dated. Frozen historical boards remain available."
+    "season": 2026,
+    "week": 17,
+    "status": "not-frozen",
+    "captureDeadline": "2027-01-03T18:00:00+00:00",
+    "registeredOrigin": "2026-12-31T13:15:00.000Z",
+    "scheduledOriginPassed": true,
+    "reason": "Week 17 has not been captured or published. A prospective manual board may still be captured before the first Sunday/Monday kickoff. The registered scheduled origin has passed; no scheduled holdout catch-up is allowed."
   },
   "record": {
     "wins": 0,
